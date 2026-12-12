@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\corei5\\Desktop\\CSharp\\CS8\\CS8.csproj": {}
+    "C:\\Users\\Usuario\\Desktop\\CSharp\\CS8\\CS8.csproj": {}
   },
   "projects": {
-    "C:\\Users\\corei5\\Desktop\\CSharp\\CS8\\CS8.csproj": {
+    "C:\\Users\\Usuario\\Desktop\\CSharp\\CS8\\CS8.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\corei5\\Desktop\\CSharp\\CS8\\CS8.csproj",
+        "projectUniqueName": "C:\\Users\\Usuario\\Desktop\\CSharp\\CS8\\CS8.csproj",
         "projectName": "CS8",
-        "projectPath": "C:\\Users\\corei5\\Desktop\\CSharp\\CS8\\CS8.csproj",
-        "packagesPath": "C:\\Users\\corei5\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\corei5\\Desktop\\CSharp\\CS8\\obj\\",
+        "projectPath": "C:\\Users\\Usuario\\Desktop\\CSharp\\CS8\\CS8.csproj",
+        "packagesPath": "C:\\Users\\Usuario\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Usuario\\Desktop\\CSharp\\CS8\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\corei5\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Usuario\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -61,7 +61,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
